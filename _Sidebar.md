@@ -1,4 +1,4 @@
 * First
-*  Inner
+* * Inner
 * Second
 * Third
